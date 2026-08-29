@@ -1,4 +1,4 @@
-# DADOS REAIS EXTRAÍDOS DA PLANILHA PASTA 8-1 E DEMANDA SETEMBRO
+# DADOS REAIS EXTRAÍDOS DA PLANILHA PASTA 8-1 E DEMANDA DE SETEMBRO
 DEMANDA_SETEMBRO = {
     "total_unidades": 3250,
     "total_horas": 146.314,
@@ -12,7 +12,6 @@ DEMANDA_SETEMBRO = {
 
 OPERADORES = {
     "Saulo": {"capacidade_bruta": 176, "efetividade": 0.65, "posto": "Solda M1"},
-    "//": "SPOF: Solda M1",
     "Marcio": {"capacidade_bruta": 176, "efetividade": 0.75, "posto": "Solda/Apoio"},
     "Miguel": {"capacidade_bruta": 176, "efetividade": 0.80, "posto": "Torno/Fresas"},
     "Kauan": {"capacidade_bruta": 176, "efetividade": 0.80, "posto": "Torno/Fresas"},
